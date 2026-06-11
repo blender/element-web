@@ -40,7 +40,7 @@ const DefaultWelcome: React.FC = () => {
                 </Button>
                 {showGuestFunctions && (
                     <Button as="a" href="#/directory" kind="tertiary" size="md">
-                        {_t("action|explore_rooms")}
+                        {_t("action|explore_rooms")} ({_t("common|guest")})
                     </Button>
                 )}
             </div>
