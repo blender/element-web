@@ -1,0 +1,25 @@
+From 322bac5bcff8fb697818b803b538362d5bb3c3f1 Mon Sep 17 00:00:00 2001
+From: Bart van der Braak <bart@vanderbraak.nl>
+Date: Thu, 11 Jun 2026 11:31:05 +0200
+Subject: [PATCH 2/2] BLENDER: Hardcode OpenGraph image location URL
+
+---
+ apps/web/webpack.config.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/apps/web/webpack.config.ts b/apps/web/webpack.config.ts
+index 3017e1c6e8..af88300ce6 100644
+--- a/apps/web/webpack.config.ts
++++ b/apps/web/webpack.config.ts
+@@ -52,7 +52,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
+ 
+ dotenv.config();
+ let ogImageUrl = process.env.RIOT_OG_IMAGE_URL;
+-if (!ogImageUrl) ogImageUrl = "https://app.element.io/themes/element/img/logos/opengraph.png";
++if (!ogImageUrl) ogImageUrl = "https://chat.staging.blender.org/og.png";
+ 
+ const cssThemes = {
+     // CSS themes
+-- 
+2.50.1
+
