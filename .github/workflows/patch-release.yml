@@ -1,0 +1,2 @@
+name: Patch upstream release
+run-name: Apply patches to release ${{ inputs.tag }}
